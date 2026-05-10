@@ -1,0 +1,23 @@
+.image {
+    height: 360px;
+    width: 640px;
+    position: relative;
+}
+
+.img-wrapper{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 360px;
+    width: 0;
+    overflow: hidden;
+    transition: width 2s;
+}
+
+.width-full{
+    width: 640px;
+}
+
+.none{
+    visibility: hidden;
+}
